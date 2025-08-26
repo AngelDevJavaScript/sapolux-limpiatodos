@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Limpia - Productos</title>
+  <link rel="stylesheet" href="Stilos.css">
+</head>
+<body>
+  <!-- ======= HEADER ======= -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Limpia</div>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="Index.html">Inicio</a></li>
+        <li><a href="Productos.html">Productos</a></li>
+        <li><a href="Nosotros.html">Nosotros</a></li>
+        <li><a href="Contacto.html">Contacto</a></li>
+      </ul>
+      <div class="cart-icon" id="cart-icon">🛒<span id="cart-count">0</span></div>
+    </nav>
+  </header>
+
+  <!-- ======= PRODUCTOS ======= -->
+  <section class="productos">
+    <h2>Nuestros Productos</h2>
+    <div class="productos-grid">
+      <div class="producto">
+        <img src="img/detergente.jpg" alt="Detergente">
+        <h3>Detergente</h3>
+        <p>$10</p>
+        <button class="add-to-cart" data-name="Detergente" data-price="10">Agregar</button>
+      </div>
+      <div class="producto">
+        <img src="img/limpiavidrios.jpg" alt="Limpiavidrios">
+        <h3>Limpiavidrios</h3>
+        <p>$8</p>
+        <button class="add-to-cart" data-name="Limpiavidrios" data-price="8">Agregar</button>
+      </div>
+      <div class="producto">
+        <img src="img/desinfectante.jpg" alt="Desinfectante">
+        <h3>Desinfectante</h3>
+        <p>$12</p>
+        <button class="add-to-cart" data-name="Desinfectante" data-price="12">Agregar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CARRITO ======= -->
+  <section class="carrito" id="carrito">
+    <h2>Carrito de Compras</h2>
+    <ul id="cart-items"></ul>
+    <p>Total: $<span id="cart-total">0</span></p>
+    <button id="clear-cart">Vaciar Carrito</button>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer>
+    <p>© 2025 Limpia - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
